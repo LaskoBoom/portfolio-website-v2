@@ -1,0 +1,61 @@
+// ==========================
+// Variables for Portfolio Site
+// ==========================
+
+
+// Colors
+
+$color-primary: rgb(92, 118, 182);
+$color-secondary: rgba(92, 118, 182, 0.7);
+$color-bg: rgb(255, 255, 255);
+$color-text: rgb(92, 118, 182);
+
+
+// Fonts
+
+$font-primary: 'Syncopate', sans-serif;
+$font-secondary: 'Questrial', sans-serif;
+
+$font-weight-regular: 400;
+$font-weight-bold: 700;
+
+
+// Typography / Type Scale
+
+$font-size-base: 1rem; // 16px
+$font-size-h1: clamp(3rem, 5vw, 6rem);      // mobile 3rem → desktop ~6rem
+$font-size-h2: clamp(2.25rem, 4.5vw, 4rem); // mobile 2.25rem → desktop ~4rem
+$font-size-h3: clamp(1.5rem, 3.5vw, 2.25rem);// mobile 1.5rem → desktop ~2.25rem
+$font-size-p: clamp(1rem, 1.5vw, 1.2rem);   // mobile 1rem → desktop ~1.2rem
+
+
+// Spacing (margins, padding, gaps)
+
+// Using a simple scale: xs → xl
+$spacing-xs: 0.5rem;   // small padding, tiny gaps
+$spacing-sm: 1rem;     // general padding, spacing between small sections
+$spacing-md: 2rem;     // main spacing between larger sections
+$spacing-lg: 3rem;     // extra spacing for major sections
+$spacing-xl: 4rem;     // hero sections, big margins
+
+
+// Breakpoints
+
+$breakpoint-sm: 576px;
+$breakpoint-md: 768px;  // your current breakpoint
+$breakpoint-lg: 1024px;
+$breakpoint-xl: 1440px;
+
+
+// Other Design Choices
+
+$border-radius: 0.5rem;         // buttons, cards
+$shadow-default: 0 2px 6px rgba(0, 0, 0, 0.1);  // subtle shadow for cards/buttons
+$transition-speed: 0.3s;        // for hover animations and interactions
+$transition-ease: ease-in-out;
+
+
+// Utility Values (optional)
+
+$max-width-container: 1200px;   // max width for .container
+$scroll-behavior: smooth;       // smooth anchor scroll

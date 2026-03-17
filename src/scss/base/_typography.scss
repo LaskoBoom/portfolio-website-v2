@@ -1,40 +1,36 @@
+@use "variables"; // make sure the path matches your main.scss
+
 html {
-  font-size: 16px;
+  font-size: variables.$font-size-base;
 }
 
 body {
-  font-family: 'Questrial', sans-serif;
+  font-family: variables.$font-primary;
   line-height: 1.6;
-  color: rgb(92, 118, 182);
-  background-color: #ffffff;
+  color: variables.$color-text;
+  background-color: variables.$color-bg;
 }
 
 h1 {
-  font-size: 3rem;
-  line-height: 1.2;
-
-  @media (min-width: 768px) {
-    font-size: 6rem;
-  }
+  font-family: variables.$font-secondary;
+  font-size: variables.$font-size-h1;
+  font-weight: variables.$font-weight-bold;
 }
 
 h2 {
-  font-size: 2.25rem;
-  line-height: 1.2;
-
-  @media (min-width: 768px) {
-    font-size: 4rem;
-  }
+  font-family: variables.$font-secondary;
+  font-size: variables.$font-size-h2;
+  font-weight: variables.$font-weight-bold;
 }
 
 h3 {
-  font-size: 1.75rem;
+  font-family: variables.$font-secondary;
+  font-size: variables.$font-size-h3;
+  font-weight: variables.$font-weight-bold;
 }
 
 p {
-  font-size: 1rem;
-
-  @media (min-width: 768px) {
-    font-size: 1.2rem;
-  }
+  font-size: variables.$font-size-p;
+  font-weight: variables.$font-weight-regular;
+  line-height: 1.6;
 }

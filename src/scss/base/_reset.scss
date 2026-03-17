@@ -6,24 +6,6 @@
   padding: 0;
 }
 
-.container {
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 0 1.5rem;
-}
-
-html {
-  font-size: 100%; /* 16px default */
-  scroll-behavior: smooth; /* smooth scrolling for anchor links */
-}
-
-body {
-  font-family: sans-serif; /* will override later with your variables */
-  line-height: 1.6;        /* better readability */
-  background-color: #fff;  /* optional default */
-  color: #000;             /* optional default */
-}
-
 ul,
 ol {
   list-style: none;

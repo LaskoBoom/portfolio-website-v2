@@ -1,9 +1,5 @@
-*,
-*::before,
-*::after {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
+html {
+  scroll-behavior: smooth;
 }
 
 .container {
@@ -12,16 +8,12 @@
   padding: 0 1.5rem;
 }
 
-html {
-  font-size: 100%; /* 16px default */
-  scroll-behavior: smooth; /* smooth scrolling for anchor links */
-}
-
-body {
-  font-family: sans-serif; /* will override later with your variables */
-  line-height: 1.6; /* better readability */
-  background-color: #fff; /* optional default */
-  color: #000; /* optional default */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
 
 ul,
@@ -35,47 +27,38 @@ a {
 }
 
 html {
-  font-size: 16px;
+  font-size: 1rem;
 }
 
 body {
-  font-family: "Questrial", sans-serif;
+  font-family: "Syncopate", sans-serif;
   line-height: 1.6;
   color: rgb(92, 118, 182);
-  background-color: #ffffff;
+  background-color: rgb(255, 255, 255);
 }
 
 h1 {
-  font-size: 3rem;
-  line-height: 1.2;
-}
-@media (min-width: 768px) {
-  h1 {
-    font-size: 6rem;
-  }
+  font-family: "Questrial", sans-serif;
+  font-size: clamp(3rem, 5vw, 6rem);
+  font-weight: 700;
 }
 
 h2 {
-  font-size: 2.25rem;
-  line-height: 1.2;
-}
-@media (min-width: 768px) {
-  h2 {
-    font-size: 4rem;
-  }
+  font-family: "Questrial", sans-serif;
+  font-size: clamp(2.25rem, 4.5vw, 4rem);
+  font-weight: 700;
 }
 
 h3 {
-  font-size: 1.75rem;
+  font-family: "Questrial", sans-serif;
+  font-size: clamp(1.5rem, 3.5vw, 2.25rem);
+  font-weight: 700;
 }
 
 p {
-  font-size: 1rem;
-}
-@media (min-width: 768px) {
-  p {
-    font-size: 1.2rem;
-  }
+  font-size: clamp(1rem, 1.5vw, 1.2rem);
+  font-weight: 400;
+  line-height: 1.6;
 }
 
 /* src/scss/pages/_index.scss */
