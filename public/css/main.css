@@ -1,0 +1,114 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+html {
+  font-size: 100%; /* 16px default */
+  scroll-behavior: smooth; /* smooth scrolling for anchor links */
+}
+
+body {
+  font-family: sans-serif; /* will override later with your variables */
+  line-height: 1.6; /* better readability */
+  background-color: #fff; /* optional default */
+  color: #000; /* optional default */
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+html {
+  font-size: 16px;
+}
+
+body {
+  font-family: "Questrial", sans-serif;
+  line-height: 1.6;
+  color: rgb(92, 118, 182);
+  background-color: #ffffff;
+}
+
+h1 {
+  font-size: 3rem;
+  line-height: 1.2;
+}
+@media (min-width: 768px) {
+  h1 {
+    font-size: 6rem;
+  }
+}
+
+h2 {
+  font-size: 2.25rem;
+  line-height: 1.2;
+}
+@media (min-width: 768px) {
+  h2 {
+    font-size: 4rem;
+  }
+}
+
+h3 {
+  font-size: 1.75rem;
+}
+
+p {
+  font-size: 1rem;
+}
+@media (min-width: 768px) {
+  p {
+    font-size: 1.2rem;
+  }
+}
+
+/* src/scss/pages/_index.scss */
+/* Placeholder styles for index.php test page */
+/* Style the header */
+header {
+  background-color: #38bdf8; /* light blue for visibility */
+  padding: 2rem;
+  text-align: center;
+  color: white;
+}
+
+/* Style the main content */
+main {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 1rem;
+  text-align: center;
+}
+
+/* Style the test button */
+#testBtn {
+  background-color: #0f172a; /* dark blue/black */
+  color: #fff;
+  border: none;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+
+#testBtn:hover {
+  background-color: #1e293b; /* slightly lighter on hover */
+}
+
+/*# sourceMappingURL=main.css.map */
